@@ -23,3 +23,11 @@ The distribution will be through [google app engine](https://cloud.google.com/ap
 ##Sharing
 
 The code sharing will be implemented via [GitHub](https://github.com/).
+
+##Coding Conventions
+
+ - Significant names will be given to variables.
+<br>
+ - Code duplication will be avoided among the stuff.
+<br>
+ - Commenting different parts of the code for mutual understanding.
