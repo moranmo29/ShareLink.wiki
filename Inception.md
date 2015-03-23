@@ -17,13 +17,13 @@
 ## tasks
 |Duration|Description|
 |----------------|-----------------------------------------------------|
-|2 weeks|The team will study the bases of the platform and technology to carry out the project|
-|1 weeks|Sketch of the site appearance, domain name selection, site features|
-|2-3 weeks|Storage-DATABASE, writing SQL queries, characterize DATABASE|
-|2 weeks|Site chassis construction|
-|2 weeks|Adding functionality to the site|
-|3 week|Using a demo to improve the site, and perform some patches|
-|1 weeks|Uploading to air|
+|2 weeks|The team will study the bases of the platform and technology to carry out the project.|
+|1 weeks|Sketch of the site appearance, domain name selection, site features.|
+|2-3 weeks|Storage-DATABASE, writing SQL queries, characterize DATABASE.|
+|2 weeks|Site chassis construction.|
+|2 weeks|Adding functionality to the site.|
+|3 week|Using a demo to improve the site, and perform some patches.|
+|1 weeks|Uploading to air.|
 
 ##Need to Learn:
 - Python
