@@ -1,5 +1,4 @@
 ## Communication:
-- ![Group meetings]()
 - ![facebook](http://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Facebook.svg/80px-Facebook.svg.png)
 - ![whatapp](http://upload.wikimedia.org/wikipedia/en/thumb/f/f7/WhatsApp_logo.svg/80px-WhatsApp_logo.svg.png)
 - ![Phone](http://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/IPhone_4_Black.jpg/80px-IPhone_4_Black.jpg)
