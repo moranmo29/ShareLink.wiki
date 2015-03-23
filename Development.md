@@ -1,11 +1,11 @@
 The project will be implemented via:
 <br>
--Html
+ - Html
 <br>
--JavaScript
+ - JavaScript
 <br>
--css
+ - css
 <br>
--SQL
+ - SQL
 <br>
--Java
+ - Java
