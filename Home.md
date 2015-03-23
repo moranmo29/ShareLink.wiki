@@ -24,7 +24,7 @@ The project is conducted as part of the software engineering course at the Azrie
 
 
 
-# team
+# [team](https://github.com/moranmo29/ShareLink/wiki/Team) 
 - Adi Greenshpan
 - Liran Harari
 - Moran Mor Yosef
