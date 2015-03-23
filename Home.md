@@ -23,9 +23,6 @@ This app helps the user in:
 
 ###chat
 
-[ Project idea document](https://www.dropbox.com/s/od0sxnvmsic7szw/%D7%94%D7%92%D7%93%D7%A8%D7%AA%20%D7%94%D7%9E%D7%95%D7%A6%D7%A8.pdf?dl=0)
-
-[ Project presentation document](https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0)
 
 The project is conducted as part of the software engineering course at the Azrieli jerusalem college engneering 
 [course site](https://github.com/jce-il/se-class/wiki)
@@ -36,6 +33,9 @@ The project is conducted as part of the software engineering course at the Azrie
 
 ##[User-Manual](https://github.com/moranmo29/ShareLink/wiki/User-Manual)
 
+##[ Project idea document](https://www.dropbox.com/s/od0sxnvmsic7szw/%D7%94%D7%92%D7%93%D7%A8%D7%AA%20%D7%94%D7%9E%D7%95%D7%A6%D7%A8.pdf?dl=0)
+
+##[ Project presentation document](https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0)
 
 
 
