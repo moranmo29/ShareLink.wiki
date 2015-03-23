@@ -1,18 +1,30 @@
 # Communication:
-- Group meetings.
+- ![Group meetings]()
 - ![facebook](http://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Facebook.svg/80px-Facebook.svg.png)
-- Whatsapp.
+- ![whatapp](http://upload.wikimedia.org/wikipedia/en/thumb/f/f7/WhatsApp_logo.svg/80px-WhatsApp_logo.svg.png)
 - Phone.
-- Email.
-- this wiki.
+- ![Email](https://addons.opera.com/media/extensions/15/11815/1.1-rev1/icons/icon_64x64.png)
+- ![gitHub](http://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/80px-GitHub_logo_2013.svg.png)
+- ![JCE](http://upload.wikimedia.org/wikipedia/he/thumb/9/95/Jerusalem_College_of_Engineering_logo.svg/80px-Jerusalem_College_of_Engineering_logo.svg.png)
 
 
 # Languages:
-
 - HTML
 - Java
 - SQL
 - JavaScript
+
+## tasks
+|Duration|Description|
+|----------------|-----------------------------------------------------|
+|2-3 week| the team will study the bases of the platform and technology it going to use to accomplish the project.|
+|1 week|Sketch of site display,Domain site selection,Site features|
+|1 week|Storage DATABASE, writing SQL queries, characterize DATABASE.|
+
+ֻ
+
+
+
 
 #Need to Learn:
 - Python
@@ -25,14 +37,14 @@
  Fonts
 
 
-#Risk Assessment
+#Risk Management
+###Risk Assessment
 
-! Very tight schedule and very massive work should be done.
-! System is depended to stable infrastructure of internet and free/homemade server that may affect our productivity and consistent advance.
-! Ramp up to sufficient programming level in short period, may be very difficult.
+* Very tight schedule and very massive work should be done.
+* System is depended to stable infrastructure of internet and free/homemade server that may affect our productivity and consistent advance.
+* Ramp up to sufficient programming level in short period, may be very difficult.
 
+###Risk Solutions
 
-#Risk Solutions
-
-! Efficient task assignation by team members abilities and task's time determination .
-! Huge effort for programming knowledge acquirement from open source communities and Google.
+* Efficient task assignation by team members abilities and task's time determination .
+* Huge effort for programming knowledge acquirement from open source communities and Google.
