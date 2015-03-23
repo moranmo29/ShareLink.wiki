@@ -11,11 +11,15 @@ The product will be implemented via:
  - SQL
 <br>
  - Java
+<br>
+ - Python
+<br>
+ - JQuery
 
 ##Distribution
 
-The distribution will be through google app engine.
+The distribution will be through [google app engine](https://cloud.google.com/appengine/docs).
 
 ##Sharing
 
-The code sharing will be implemented via GitHub.
+The code sharing will be implemented via [GitHub](https://github.com/).
