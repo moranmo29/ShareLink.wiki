@@ -12,7 +12,15 @@ This app helps the user in:
 [ Project presentation document](https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0)
 
 The project is conducted as part of the software engineering course at the Azrieli jerusalem college engneering 
-[https://github.com/jce-il/se-class/wiki](course site)
+[course site](https://github.com/jce-il/se-class/wiki)
+
+[Development](https://github.com/moranmo29/ShareLink/wiki/Development)
+[Inception](https://github.com/moranmo29/ShareLink/wiki/Inception)
+[User-Manual](https://github.com/moranmo29/ShareLink/wiki/User-Manual)
+
+
+
+
 
 # team
 - Adi Greenshpan
