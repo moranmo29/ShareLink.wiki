@@ -1,10 +1,20 @@
 # ![Logo](http://upng.co.il/uploads/bbd88ec719a0e1076d3b6b236f8efe4e.png) 
 
-ShareLink is an Network application that will store the user links to relevant sites. The application allows you to send links to a single user or groups, as well allows quick access of Links relevant to the user.
+For - Everyone
+Who - Wants to share links with friends or to share links after a hard search
+The - ShareLink
+      - is a web application
+      - which stores the user links of relevant sites and send links to a single user or groups
+Unlike - Bookmarks or mail sending 
+Our Project - allows to save and send links without any email address to friends and coworkers
+
+
+ShareLink is an Network application that will store the user links of relevant sites. The application allows you to send links to a single user or groups, as well allows quick access of Links relevant to the user.
 This app helps the user in:
 - sharing links of new or existing sites to friends.
 - sharing links to groups.
 - saving sites that the user frequently use and keeping sites that intresting us.
+
 
 
 [ Project idea document](https://www.dropbox.com/s/od0sxnvmsic7szw/%D7%94%D7%92%D7%93%D7%A8%D7%AA%20%D7%94%D7%9E%D7%95%D7%A6%D7%A8.pdf?dl=0)
