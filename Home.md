@@ -14,9 +14,11 @@ This app helps the user in:
 The project is conducted as part of the software engineering course at the Azrieli jerusalem college engneering 
 [course site](https://github.com/jce-il/se-class/wiki)
 
-[Development](https://github.com/moranmo29/ShareLink/wiki/Development)
-[Inception](https://github.com/moranmo29/ShareLink/wiki/Inception)
-[User-Manual](https://github.com/moranmo29/ShareLink/wiki/User-Manual)
+##[Development](https://github.com/moranmo29/ShareLink/wiki/Development)
+
+##[Inception](https://github.com/moranmo29/ShareLink/wiki/Inception)
+
+##[User-Manual](https://github.com/moranmo29/ShareLink/wiki/User-Manual)
 
 
 
