@@ -8,7 +8,7 @@
 - ![JCE](http://upload.wikimedia.org/wikipedia/he/thumb/9/95/Jerusalem_College_of_Engineering_logo.svg/80px-Jerusalem_College_of_Engineering_logo.svg.png)
 
 
-# Languages:
+##Languages:
 - ![HTML](http://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/40px-HTML5_logo_and_wordmark.svg.png)
 - ![JAVA](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Java_logo_and_wordmark.svg/40px-Java_logo_and_wordmark.svg.png)
 - SQL
@@ -17,15 +17,15 @@
 ## tasks
 |Duration|Description|
 |----------------|-----------------------------------------------------|
-|2 weeks| the team will study the bases of the platform and technology it going to use to accomplish the project.|
-|1 weeks|Sketch of site display,Domain site selection,Site features|
-|2-3 weeks|Storage DATABASE, writing SQL queries, characterize DATABASE.|
+|2 weeks|The team will study the bases of the platform and technology to carry out the project.|
+|1 weeks|Sketch of the site appearance, domain name selection, site features|
+|2-3 weeks|Storage-DATABASE, writing SQL queries, characterize DATABASE.|
 |2 weeks|Site chassis construction|
 |2 weeks|Adding functionality to the site|
-|3 week|using a demo for improve the site ,and make fixes|
-|1 weeks|Uploading to the air.|
+|3 week|Using a demo to improve the site, and perform some patches|
+|1 weeks|Uploading to air.|
 
-#Need to Learn:
+##Need to Learn:
 - Python
 - JQuery
 
@@ -36,7 +36,7 @@
  Fonts
 
 
-#Risk Management
+##Risk Management
 ###Risk Assessment
 
 * Very tight schedule and very massive work should be done.
