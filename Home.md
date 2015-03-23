@@ -1,11 +1,15 @@
 # ![Logo](http://upng.co.il/uploads/bbd88ec719a0e1076d3b6b236f8efe4e.png) 
 
 For - Everyone
+<br>
 Who - Wants to share links with friends or to share links after a hard search
+<br>
 The - ShareLink
       - is a web application
       - which stores the user links of relevant sites and send links to a single user or groups
+<br>
 Unlike - Bookmarks or mail sending 
+<br>
 Our Project - allows to save and send links without any email address to friends and coworkers
 
 
