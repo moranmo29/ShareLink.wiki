@@ -6,8 +6,9 @@ Who - Wants to share links with friends or to share links after a hard search
 <br>
 The - ShareLink
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;      - is a web application
-      - which stores the user links of relevant sites and send links to a single user or groups
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      - is a web application
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      - which stores the user links of relevant sites and send links to a single user or groups
 <br>
 Unlike - Bookmarks or mail sending 
 <br>
