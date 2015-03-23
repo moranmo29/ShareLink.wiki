@@ -13,8 +13,8 @@
 # Learning:
 - JavaScript
 
-Choosing a server for the website
-Choosing architecture for website
-Design
-Colors
-Fonts
+ Choosing a server for the website
+ Choosing architecture for website
+ Design
+ Colors
+ Fonts
