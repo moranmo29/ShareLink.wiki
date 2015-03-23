@@ -13,6 +13,16 @@
 - SQL
 - JavaScript
 
+##Feature list
+-share link 
+-save your favorite links
+-sharing with groups
+
+###not orgenized yet
+-sharing images and other files
+-more features
+
+
 ## tasks
 |Duration|Description|
 |----------------|-----------------------------------------------------|
