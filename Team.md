@@ -1,6 +1,6 @@
 ##Members
 
- - Adi Greenshpan
+ - Adi Greenshpan(Lasri)
 <br>
  - Daniel Korkotyan
 <br>
