@@ -14,7 +14,7 @@
 - JavaScript
 
 ##Feature list
--share link 
+-share link <br>
 -save your favorite links
 -sharing with groups
 
@@ -37,12 +37,6 @@
 ##Need to Learn:
 - Python
 - JQuery
-
- Choosing a server for the website
- Choosing architecture for website
- Design
- Colors
- Fonts
 
 
 ##Risk Management
