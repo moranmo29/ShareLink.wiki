@@ -2,7 +2,7 @@
 
 The product will be implemented via:
 <br>
- - Html
+ - HTML
 <br>
  - JavaScript
 <br>
