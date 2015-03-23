@@ -19,7 +19,7 @@
 -sharing with groups
 
 ###not orgenized yet
--sharing images and other files
+-sharing images and other files <br>
 -more features
 
 
