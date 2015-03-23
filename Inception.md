@@ -15,7 +15,7 @@
 
 ##Feature list
 -share link <br>
--save your favorite links
+-save your favorite links <br>
 -sharing with groups
 
 ###not orgenized yet
