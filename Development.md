@@ -26,7 +26,7 @@ The code sharing will be implemented via [GitHub](https://github.com/).
 
 ##Coding Conventions
 
- - Significant names will be given to variables.
+ - Significant names will be given to classes, methods and variables.
 <br>
  - Code duplication will be avoided among the stuff.
 <br>
