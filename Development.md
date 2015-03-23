@@ -31,3 +31,7 @@ The code sharing will be implemented via [GitHub](https://github.com/).
  - Code duplication will be avoided among the stuff.
 <br>
  - Commenting different parts of the code for mutual understanding.
+
+
+##Diagram 
+![](https://www.imageupload.co.uk/images/2015/03/23/d745e696512da483.png)
