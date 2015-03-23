@@ -1,6 +1,6 @@
-##Implementation:
+##Implementation
 
-The project will be implemented via:
+The product will be implemented via:
 <br>
  - Html
 <br>
@@ -12,3 +12,10 @@ The project will be implemented via:
 <br>
  - Java
 
+##Distribution
+
+The distribution will be through google app engine.
+
+##Sharing
+
+The code sharing will be implemented via GitHub.
