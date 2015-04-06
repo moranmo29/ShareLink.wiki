@@ -10,7 +10,7 @@
 ##Languages:
 - ![HTML](http://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/40px-HTML5_logo_and_wordmark.svg.png)
 - ![JAVA](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Java_logo_and_wordmark.svg/40px-Java_logo_and_wordmark.svg.png)
-- ![SQL](https://cloud.google.com/cloud/images/cloud-sql-icon-54x48.png)
+- ![SQL](http://s17.postimg.org/j68fx343f/google_sql.jpg)
 - JavaScript
 
 ##Feature list
