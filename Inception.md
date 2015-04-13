@@ -10,7 +10,6 @@
 ##Languages:
 - ![HTML](http://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/40px-HTML5_logo_and_wordmark.svg.png)
 - ![JAVA](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Java_logo_and_wordmark.svg/40px-Java_logo_and_wordmark.svg.png)
-- ![SQL](http://s17.postimg.org/j68fx343f/google_sql.jpg)
 - ![JavaScript](http://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/40px-Unofficial_JavaScript_logo_2.svg.png)
 
 ##Feature list
@@ -26,9 +25,9 @@
 ## tasks
 |Duration|Description|
 |----------------|-----------------------------------------------------|
+|2-3 weeks|Sketch of the site appearance, domain name selection, site features.|
 |2 weeks|The team will study the bases of the platform and technology to carry out the project.|
-|1 weeks|Sketch of the site appearance, domain name selection, site features.|
-|2-3 weeks|Storage-DATABASE, writing SQL queries, characterize DATABASE.|
+|2-3 weeks|Storage-DATABASE, characterize DATABASE.|
 |2 weeks|Site chassis construction.|
 |2 weeks|Adding functionality to the site.|
 |3 week|Using a demo to improve the site, and perform some patches.|
