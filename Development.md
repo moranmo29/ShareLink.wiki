@@ -8,8 +8,6 @@ The product will be implemented via:
 <br>
  - css
 <br>
- - SQL
-<br>
  - Java
 <br>
  - Python
