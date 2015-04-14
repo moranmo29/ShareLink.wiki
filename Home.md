@@ -21,24 +21,24 @@ This app helps the user in:
 - sharing links to groups.
 - saving sites that the user frequently use and keeping sites that intresting us.
 
-###[chat](https://gitter.im/moranmo29/teamShareLink )
+####[chat](https://gitter.im/moranmo29/teamShareLink )
 
 The project is conducted as part of the software engineering course at the Azrieli jerusalem college engneering 
 [course site](https://github.com/jce-il/se-class/wiki)
 
-###[Development](https://github.com/moranmo29/ShareLink/wiki/Development)
+####[Development](https://github.com/moranmo29/ShareLink/wiki/Development)
 
-###[Inception](https://github.com/moranmo29/ShareLink/wiki/Inception)
+####[Inception](https://github.com/moranmo29/ShareLink/wiki/Inception)
 
-###[User-Manual](https://github.com/moranmo29/ShareLink/wiki/User-Manual)
+####[User-Manual](https://github.com/moranmo29/ShareLink/wiki/User-Manual)
 
-###[ Project idea document](https://www.dropbox.com/s/od0sxnvmsic7szw/%D7%94%D7%92%D7%93%D7%A8%D7%AA%20%D7%94%D7%9E%D7%95%D7%A6%D7%A8.pdf?dl=0)
+####[ Project idea document](https://www.dropbox.com/s/od0sxnvmsic7szw/%D7%94%D7%92%D7%93%D7%A8%D7%AA%20%D7%94%D7%9E%D7%95%D7%A6%D7%A8.pdf?dl=0)
 
-###[ Project presentation document](https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0)
+####[ Project presentation document](https://www.dropbox.com/s/wv71w8iv3dh41ft/shareLink.pptx?dl=0)
 
 ####[SRS](https://drive.google.com/file/d/0BzuVpqTuy2XmdGhqNjB6QXpvZ00/view?usp=sharing )
 <br><br>
-## [team](https://github.com/moranmo29/ShareLink/wiki/Team) 
+### [team](https://github.com/moranmo29/ShareLink/wiki/Team) 
 - Adi Greenshpan
 - Liran Harari
 - Moran Mor Yosef
