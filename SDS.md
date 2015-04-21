@@ -92,7 +92,7 @@ B. Import contacts Gmail - with the approval of the user. This design class cont
 ###7.Risk management
 <br>
 1-high , 3-low <br>
-
+![](https://www.imageupload.co.uk/images/2015/04/21/adiiiiii.png)
 
 ###8.Product-documentation
 On the main page we can send email (in the appropriate location) link, without registration,
@@ -104,4 +104,4 @@ After login / register will be redirected to your personal page, where you can:
 - Viewing a group you are in them, and the ability to open your own team, as well as the option to send a link to the group so that you get all the members of this group.
 
 _____________________________________________________________________________________________________________
-#####[SDS](https://drive.google.com/file/d/0BzuVpqTuy2XmaG0xS1FQenl2Q2s/view?usp=sharing)
+###[SDS](https://drive.google.com/file/d/0BzuVpqTuy2XmaG0xS1FQenl2Q2s/view?usp=sharing)-in hebrew
