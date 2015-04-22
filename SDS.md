@@ -30,6 +30,9 @@ At the end of the specification set out functionality demands, and then there is
 That may arise during the project: the severity of the impact on the project, the likelihood that the risk will occur, measures
 Lowering risk and dealing if the risk occurs.
 
+#####capability
+![](https://www.imageupload.co.uk/images/2015/04/22/55555.png)
+
 ###2.Deployment Diagrams
 ![Deployment Diagrams](https://www.imageupload.co.uk/images/2015/04/21/1.png)
 
