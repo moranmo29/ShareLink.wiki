@@ -1,6 +1,5 @@
 ##Project code
-The code is managed on 'github'.
-and written the following languages:
+The code is managed on 'github', and written the following languages:
 - Python
 - CSS
 - HTML 
@@ -10,7 +9,7 @@ and written the following languages:
 In order to compile this project-code you will need to install:
 
 1. 'Python' - https://www.python.org/
-2. 'PyCharm' - Smart code editor - https://www.jetbrains.com/pycharm/
+2. 'PyCharm' - smart code editor - https://www.jetbrains.com/pycharm/
 
 Compile, build and run.
 
