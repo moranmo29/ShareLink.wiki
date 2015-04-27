@@ -9,7 +9,7 @@ You can easily enter ShareLink from any computer with a browser, it is free to u
 At first, when you enter the site you have an option to ShareLink to Email, which means that you can send a limited number of links from the site, without login, to an specific Email address.
 In the main page you can also sign in to the site, by fill the required fields.
 
-####login:
+####Login:
 You will need to fill the following details
 - Full name
 - User name
