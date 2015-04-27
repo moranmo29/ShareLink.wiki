@@ -8,9 +8,11 @@ and written the following languages:
 
 ##Compilation & Running
 In order to compile this project-code you will need to install:
-1. 'Python' (https://www.python.org/)
-2. 'PyCharm' - Smart code editor (https://www.jetbrains.com/pycharm/).
-after that, Compile and build , Then Run.
+
+1. 'Python' - https://www.python.org/
+2. 'PyCharm' - Smart code editor - https://www.jetbrains.com/pycharm/
+
+Compile and build , Then Run.
 
 ##Bugs 
 
