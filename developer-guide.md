@@ -4,7 +4,7 @@ The code is managed on 'github', and written the following languages:
 - CSS
 - HTML 
 - App Engine 
-<link> 
+[link] soon 
 
 ##License 
 This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
@@ -30,6 +30,6 @@ In order to compile this project-code you will need to install:
 ##Checking 
 ##New version
 ##Bugs 
-Bugs list is in <link> 
+Bugs list is in [link] soon 
 
 
