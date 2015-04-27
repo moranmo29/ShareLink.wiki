@@ -10,6 +10,9 @@ iteration 0 - ZFR contain:
   c. Preliminary documentation
 - The first round design method Scram.  
 
+Table of Properties associated with, would be preferred and appreciated
+Resources to this list are mostly user stories
+we insert the properties in Task github
 ####Product Backlog
 - [Product Backlog] (https://github.com/moranmo29/ShareLink/issues)
 - [TB] (https://huboard.com/moranmo29/ShareLink#/milestones)
