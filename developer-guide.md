@@ -4,24 +4,32 @@ The code is managed on 'github', and written the following languages:
 - CSS
 - HTML 
 - App Engine 
+<link> 
 
-##Compilation & Running
+##License 
+This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
+
+Copyright (c) 2015, ShareLink
+All rights reserved.
+<br>The BSD 2-Clause License<br/>
+>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+<br>
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. <br/>
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+##Directory structure and files in the project
+
+##Compilation & Running 
 In order to compile this project-code you will need to install:
-
+<br>
 1. 'Python' - https://www.python.org/
 2. 'PyCharm' - smart code editor - https://www.jetbrains.com/pycharm/
+<br/>Compile, build and run.
 
-Compile, build and run.
-
+##Checking 
+##New version
 ##Bugs 
+Bugs list is in <link> 
 
 
-##License
-This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
-####Terms of Service
-You are responsible for your use of the Services, for any Content you post to the Services, and for any consequences thereof. The Content you submit, post, or display will be able to be viewed by other users of the Services and through third party services and websites. By accessing or using the Services you agree to be bound by these Terms. You may use the Services only if you can form a binding contract with ShareLink.
-We also retain the right to create limits on use and storage at our sole discretion at any time without prior notice to you. You are responsible for safeguarding the password that you use to access the Services and for any activities or actions under your password. We encourage you to use "strong" passwords with your account. ShareLink cannot and will not be liable for any loss or damage arising from your failure to comply with the above.
-We reserve the right to remove Content alleged to be infringing without prior notice, at our sole discretion, and without liability to you. In appropriate circumstances, ShareLink will also terminate a user’s account if the user is determined to be a repeat infringer. We may suspend or terminate your accounts or cease providing you with all or part of the Services at any time for any reason. 
-
-####Content on the Services
-All Content, whether publicly posted or privately transmitted, is the sole responsibility of the person who originated such Content. We may not monitor or control the Content posted via the Services and, we cannot take responsibility for such Content. Any use or reliance on any Content or materials posted via the Services or obtained by you through the Services is at your own risk. We do not endorse, support, represent or guarantee the completeness, truthfulness, accuracy, or reliability of any Content or communications posted via the Services or endorse any opinions expressed via the Services. You understand that by using the Services, you may be exposed to Content that might be offensive, harmful, inaccurate or otherwise inappropriate, or in some cases, postings that have been mislabeled or are otherwise deceptive. Under no circumstances will ShareLink be liable in any way for any Content, including, but not limited to, any errors or omissions in any Content, or any loss or damage of any kind incurred as a result of the use of any Content posted, emailed, transmitted or otherwise made available via the Services or broadcast elsewhere
