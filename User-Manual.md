@@ -11,10 +11,10 @@ In the main page you can also sign in to the site, by fill the required fields.
 
 ####login:
 you need to fill the following details
-- full name
-- user name
+- Full name
+- User name
 - Email
-- password
+- Password
 
 ####After login to the system you can enjoy the following options:
 
