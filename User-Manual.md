@@ -22,13 +22,9 @@ For sign in you need to fill the following details
 ####After login to the system you can enjoy the following options:
 
 - Sending link to your contacts, by copying the URL, and a descreption if necessary and click the "add" button
-
 - Watch recieved links, and decide if save the link or delete it 
-
 - Watch your contacts list, with the option to add new contact by clicking the "add" button, or delete a exist contact by clicking "remove" button next to the specific contact.
-
 - Watch your groups list, that you member in, with the option to create new group by clicking "create new group" and remove group by clicking "remove group".
-
 - And log out from the system, by clicking  "sign out" in every page.
 
 ###How to report a bug if found:
