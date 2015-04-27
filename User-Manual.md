@@ -32,7 +32,9 @@ For sign in you need to fill the following details
 - And log out from the system, by clicking  "sign out" in every page.
 
 ###How to report a bug if found:
-- You can use the option "contact us" and send us the problem. 
+
+- You can use the option "contact us" and send us the problem.
+ 
 - Add a new issue with "bug" type to our repository.
 
 
