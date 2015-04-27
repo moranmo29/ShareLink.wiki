@@ -5,12 +5,12 @@ User can also save his favorite links in his personal page.
 
 ###General Overview of Product Use:
 
-you can easily enter ShareLink from any computer with a browser, it is free to use and login.
+You can easily enter ShareLink from any computer with a browser, it is free to use and login.
 At first, when you enter the site you have an option to ShareLink to Email, which means that you can send a limited number of links from the site, without login, to an specific Email address.
 In the main page you can also sign in to the site, by fill the required fields.
 
 ####login:
-you need to fill the following details
+You will need to fill the following details
 - Full name
 - User name
 - Email
@@ -18,18 +18,18 @@ you need to fill the following details
 
 ####After login to the system you can enjoy the following options:
 
-- sending link to your contacts.
+- Sending link to your contacts.
 
-- watch recieved links. 
+- Watch recieved links. 
 
-- watch your contacts list, add new contact and remove contact. 
+- Watch your contacts list, add new contact and remove contact. 
 
-- watch your groups list, create new group and remove group.
+- Watch your groups list, create new group and remove group.
 
-- and log out from the system.
+- And log out from the system.
 
 ###How to report a bug if found:
-- you can use the option "contact us" and send us the problem. 
+- You can use the option "contact us" and send us the problem. 
 - Add a new issue with "bug" type to our repository.
 
 
