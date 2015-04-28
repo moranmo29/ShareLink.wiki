@@ -28,7 +28,7 @@ Use cases and user stories, as well as infrastructure and required preparations 
 - [Developer guide] (https://github.com/moranmo29/ShareLink/wiki/developer-guide)
 
 ####Next iter - ZFR
-- [Huboard\iter1- ZFR] (https://github.com/moranmo29/ShareLink/issues/10)
+- [Huboard\iter1- ZFR] (https://github.com/moranmo29/ShareLink/milestones/iter1-%20MVP)
 
 ####Prototype
 - [ShareLink prototype version] ()
