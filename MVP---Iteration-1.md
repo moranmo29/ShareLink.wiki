@@ -19,6 +19,14 @@ In this round we will complete those following tasks:
 - Daniel Korkotyan
 - Shiran Mor-Yosef
 
+####Implementation evaluation plan
+| #        |           Title                       | Estimate Time (hours)|
+|----------|---------------------------------------|------------------|
+|    1     |Write initial version - ShareLink site | 12-14|
+|    2     | Upload the first version on web server| 2|
+|    3     | Adding user to the web site|  7-8|
+|    4     | Database| couple of days|
+
 ####Tasks Status
 - [Issues](https://github.com/moranmo29/ShareLink/issues)
 - [Huboard](https://huboard.com/moranmo29/ShareLink#/milestones)
@@ -30,6 +38,7 @@ Screenshots [after](not yet)
 
 ####Relevant diagrams
 ![](https://www.imageupload.co.uk/images/2015/04/21/8.png)
+
 
 
 ####Round Summary
