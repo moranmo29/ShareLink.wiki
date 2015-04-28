@@ -1,3 +1,6 @@
+##Code access
+in the code page, you can find download zip that contain all the code of the project.
+
 ##Project code
 The code is managed on 'github', and written the following languages:
 - Python
