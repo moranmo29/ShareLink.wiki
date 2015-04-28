@@ -1,6 +1,6 @@
 #Software Design Specification
 _________________________________________________________________________________________________
-###[SDS](https://drive.google.com/file/d/0B5DRcOMr5vulbmliQzZrakNZdXM/view?usp=sharing)-in hebrew
+###[SDS](https://www.dropbox.com/s/ippzbgu17h7sukw/SDS.docx?dl=0)-in hebrew **--UPDATED--**
 _________________________________________________________________________________________________
 ###1. Main page
 This document will be organized patterns of system architecture:
