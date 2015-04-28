@@ -29,7 +29,7 @@ For sign in you need to fill the following details
 
 ###How to report a bug if found:
 
-- You can use the option "contact us" and send us the problem.
+- You can use the option "contact us" and send us the problem, you just need to set the title to "report bug".
  
 - Add a new issue with "bug" type to our repository.
 
