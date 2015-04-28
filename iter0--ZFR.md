@@ -44,4 +44,6 @@ In the next round we will complete those following tasks:
 |    3     | Adding user to the web site| after registration - adding user to the DataBase |
 |    4     | Database| building the database and its access functions |           Description            |
 
+####Testing
+we'll check that we can enter the site from the internet and check that all the buttons work and directe to the right pages.
 
