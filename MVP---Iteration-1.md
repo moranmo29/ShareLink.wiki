@@ -2,7 +2,7 @@
 
 
 #### Goals for the next round (01)
-In the next round we will complete those following tasks:
+In this round we will complete those following tasks:
 <br>
 
 | #        |           Title                       |           Description            |
