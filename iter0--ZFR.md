@@ -32,3 +32,16 @@ Use cases and user stories, as well as infrastructure and required preparations 
 
 ####Prototype
 - [ShareLink prototype version] ()
+
+####Task planning for next round
+In the next round we will complete those following tasks:
+<br>
+
+| #        |           Title                       |           Description            |
+|----------|---------------------------------------|----------------------------------|
+|    1     |Write initial version - ShareLink site | create initial environment for the user|
+|    2     | Upload the first version on web server| Uploading initial version of the site to the network |
+|    3     | Adding user to the web site| after registration - adding user to the DataBase |
+|    4     | Database| building the database and its access functions |           Description            |
+
+
