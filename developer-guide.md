@@ -33,6 +33,7 @@ MODELS folder - Definitions database models
 In order to compile this project-code you will need to install:
 <br>
 1. 'Python' - https://www.python.org/
+<br>
 2. 'PyCharm' - smart code editor - https://www.jetbrains.com/pycharm/
 <br/>Compile, build and run.
 
