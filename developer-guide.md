@@ -14,7 +14,7 @@ This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of 
 
 Copyright (c) 2015, ShareLink
 All rights reserved.
-<br>The BSD 2-Clause License<br/>
+<br>The BSD 2-Clause License <br/>
 >Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 <br>
 1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. <br/>
