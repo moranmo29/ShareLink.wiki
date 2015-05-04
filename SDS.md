@@ -36,11 +36,11 @@ Lowering risk and dealing if the risk occurs.
 ###2.Deployment Diagrams
 ![Deployment Diagrams](https://www.imageupload.co.uk/images/2015/04/21/1.png)
 
-*Application server- our web
+*Application server*- our web
 <br>
-*Pc- the user computer
+*Pc*- the user computer
 <br>
-*Google accounts- google accounts from google server
+*Google accounts*- google accounts from google server
 <br>
 
 
