@@ -31,10 +31,18 @@ That may arise during the project: the severity of the impact on the project, th
 Lowering risk and dealing if the risk occurs.
 
 #####capability
-![](https://www.imageupload.co.uk/images/2015/04/22/55555.png)
+![](https://www.imageupload.co.uk/images/2015/05/04/b731240cdf24b759.jpg)
 
 ###2.Deployment Diagrams
 ![Deployment Diagrams](https://www.imageupload.co.uk/images/2015/04/21/1.png)
+
+*Application server- our web
+<br>
+*Pc- the user computer
+<br>
+*Google accounts- google accounts from google server
+<br>
+
 
 This diagram shows that the use of database - google database, which will be stored in all the relevant details of the website.
 The application contains the user interface, logical class and a link to the database above.
@@ -47,7 +55,7 @@ CRC cards
 
 ![CRC cards](https://www.imageupload.co.uk/images/2015/04/21/2b790b.png)
 
-The relationships between departments
+The relationships between classes
 
 ![](https://www.imageupload.co.uk/images/2015/04/21/4d31d35ad9656712.png)
 
@@ -92,8 +100,11 @@ Steps:<br>
 This diagram describes the method of recording information and the types of files that the system will store in the database
 
 ####6.Non-functional requirements
-A. Adding a Web browser button - under Google. (out of our control) <br>
-B. Import contacts Gmail - with the approval of the user. This design class contacts will be responsible for the event will be this extension.
+A. Execution enviornment: python- google app engine, css and html files.
+B. Security: every user can watch only in his personal page, and the relevant his database.
+C. Compatibility: internet applications from any browser. 
+D. Performance: simple interface with high performances. 
+
 
 ###7.Risk management
 <br>
@@ -108,5 +119,9 @@ After login / register will be redirected to your personal page, where you can:
 - View your contacts, and the option to add a new contact using the button adding, or deleting an existing contact.
 - Send Link by selecting a contact from your list, copy the link address to the space, adding a description if needed and click "Send".
 - Viewing a group you are in them, and the ability to open your own team, as well as the option to send a link to the group so that you get all the members of this group.
+
+####9.[User Manual](https://github.com/moranmo29/ShareLink/wiki/User-Manual)
+
+####10.[Developer Guide](https://github.com/moranmo29/ShareLink/wiki/developer-guide)
 
 _____________________________________________________________________________________________________________
