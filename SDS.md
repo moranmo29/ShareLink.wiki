@@ -36,11 +36,11 @@ Lowering risk and dealing if the risk occurs.
 ###2.Deployment Diagrams
 ![Deployment Diagrams](https://www.imageupload.co.uk/images/2015/04/21/1.png)
 
-*Application server*- our web
+**Application server**- our web
 <br>
-*Pc*- the user computer
+**Pc**- the user computer
 <br>
-*Google accounts*- google accounts from google server
+**Google accounts**- google accounts from google server
 <br>
 
 
@@ -100,10 +100,10 @@ Steps:<br>
 This diagram describes the method of recording information and the types of files that the system will store in the database
 
 ####6.Non-functional requirements
-A. Execution enviornment: python- google app engine, css and html files.
-B. Security: every user can watch only in his personal page, and the relevant his database.
-C. Compatibility: internet applications from any browser. 
-D. Performance: simple interface with high performances. 
+A. Execution enviornment: python- google app engine, css and html files.<br>
+B. Security: every user can watch only in his personal page, and the relevant his database.<br>
+C. Compatibility: internet applications from any browser. <br>
+D. Performance: simple interface with high performances. <br>
 
 
 ###7.Risk management
