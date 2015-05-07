@@ -21,10 +21,15 @@ In this round we will complete those following tasks:
 ####Implementation evaluation plan
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |Write initial version - ShareLink site | 12-14|
-|    2     | Upload the first version on web server| 2|
-|    3     | Adding user to the web site|  7-8|
-|    4     | Database| couple of days|
+|    1     |Write home page  | 6|
+|    2     |write the personal page|10|
+|    3     |write newLinks page|5|
+|    4     |Write contacts page|4|
+|    5     |Write details page|2|
+|    6     |Write contact us page|3|
+|    7     |Write My groups page|6|
+|    8     | Upload the first version on web server| 2|
+
 
 ####Tasks Status
 - [Issues](https://github.com/moranmo29/ShareLink/issues)
