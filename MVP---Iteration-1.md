@@ -9,7 +9,6 @@ In this round we will complete those following tasks:
 |----------|---------------------------------------|----------------------------------|
 |    1     |Write initial version - ShareLink site | create initial environment for the user|
 |    2     | Upload the first version on web server| Uploading initial version of the site to the network |
-|    3     | Adding user to the web site| after registration - adding user to the DataBase |
 
 ####Product Owner
 - Adi Greenshpan
