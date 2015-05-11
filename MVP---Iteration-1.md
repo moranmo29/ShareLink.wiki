@@ -1,4 +1,4 @@
-## Client Display
+## Client Display (GUI)
 
 
 #### Goals for the next round (01)
