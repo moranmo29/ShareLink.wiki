@@ -21,10 +21,11 @@ In this round we will complete those following tasks:
 ####Implementation evaluation plan
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |implement registration in home page  | 13-17 hours|
-|    2     |implement 'save link' in accordance the 'My Saved Links' page|12-15 hours|
-|    3     |implement 'save link' in accordance the 'NewLinks' page|12-15 hours|
-|    4     | Upload this version on web server| 2 hours|
+|    1     |Create database for users and for list links| 10-12 hours| 
+|   2      |implement registration in home page  | 13-17 hours|
+|    3     |implement 'save link' in accordance the 'My Saved Links' page|12-15 hours|
+|    4     |implement 'save link' in accordance the 'NewLinks' page|12-15 hours|
+|    5     | Upload this version on web server| 2 hours|
 
 
 ####Tasks Status
