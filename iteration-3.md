@@ -31,7 +31,7 @@ In this round we will complete those following tasks:
 - [Huboard](https://huboard.com/moranmo29/ShareLink#/milestones)
 
 ####Before and After pictures of the tasks board
-Screenshots [before](https://www.imageupload.co.uk/image/ZPEK) 
+Screenshots [before](https://www.imageupload.co.uk/images/2015/05/25/39431c.png) 
 <br>
 Screenshots [after](not yet)
 
