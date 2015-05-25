@@ -7,9 +7,10 @@ In this round we will complete those following tasks:
 
 | #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |Working on the implementation -<br>User Story: 'save link' | Progress in the implementation 'save link' in:<br>My Saved Links page<br>NewLinks page<br>|
-|    2     | Registration| getting started on the web site registration|
-|    3     | Upload this update version on web server| Uploading the new version of the site to the network |
+|    1     | Registration| getting started on the web site registration|
+|    2     | Working on the implementing a button to  share links from the home page  | this provides an option to share links between users and non uers. clicking  button "share link", opens a new window that contains the link. the user should insert an email address or user name. additionally, the user can add  a description of the link.|
+|    3     |Working on the implementation -<br>User Story: 'save link' | Progress in the implementation 'save link' in:<br>My Saved Links page<br>NewLinks page<br>|
+|    4     | Upload this update version on web server| Uploading the new version of the site to the network |
 
 ####Product Owner
 - Adi Greenshpan
