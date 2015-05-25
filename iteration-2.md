@@ -36,7 +36,7 @@ In this round we will complete those following tasks:
 Screenshots [before](https://www.imageupload.co.uk/image/ZPEK) 
 <br>
 Screenshots [after](https://www.imageupload.co.uk/images/2015/05/25/2d40be.png)
-[after1](https://www.imageupload.co.uk/images/2015/05/25/285a39.pn)
+[after1](https://www.imageupload.co.uk/images/2015/05/25/285a39.png)
 
 ####Relevant diagrams
  save link in 'My Saved Links' page:
