@@ -1,4 +1,4 @@
-##share & recieve link
+##contacts & contact us
 
 #### Goals for the next round (03)
 In this round we will complete those following tasks:
