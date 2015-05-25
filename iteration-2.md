@@ -22,10 +22,12 @@ In this round we will complete those following tasks:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
 |    1     |Create database for users and for list links| 10-12 hours| 
-|   2      |implement registration in home page  | 13-17 hours|
-|    3     |implement 'save link' in accordance the 'My Saved Links' page|12-15 hours|
-|    4     |implement 'save link' in accordance the 'NewLinks' page|12-15 hours|
-|    5     | Upload this version on web server| 2 hours|
+|    2     |implement registration in home page  | 13-17 hours|
+|    3     |implementing  a button to  share links from the home page| 8-11| 
+|    4     |implement 'save link' in accordance the 'My Saved Links' page|12-15 hours|
+|    5     |implement 'save link' in accordance the 'NewLinks' page|12-15 hours|
+|    6     | Upload this version on web server| 2 hours|
+
 
 
 ####Tasks Status
