@@ -6,8 +6,8 @@ In this round we will complete those following tasks:
 
 | #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |working on the implementation-<br>user story: sharelink between users | in:<br> my saved links <br> new links <br> my personal contacts<br> |
-|    2     |working on the implementation-<br>user story: add contact | in:<br> my personal contacts |
+|    1     |working on the implementation-<br>user story: send link to other users | Progress in the implementation 'send link' in:<br> My Saved Link <br> My Personal Contact<br> |
+|    2     |working on the implementation-<br>user story: add contact | in:<br> My Personal Contact |
 |    3     | implement contact us | in:<br> contact us|
 |    4     | fix bugs from previous iteration|  |
 
