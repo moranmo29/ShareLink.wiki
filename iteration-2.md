@@ -44,11 +44,7 @@ Screenshots [after](https://www.imageupload.co.uk/images/2015/05/25/2d40be.png)
 
 
 
-####Round Summary
+####[Round Summary](https://drive.google.com/file/d/0B5DRcOMr5vulaXNZQmQ0Uk9vejA/view?usp=sharing)
 
 
-<br>-improve code: we used django to shorten our HTML pages code (from iter 1)
-<br>-build a database that contains list of 'saved links' with user
-<br>-implementing a button to share links from the home page
-<br>-implement the registration to the web + adding user to the database
-<br>-update the web with the following changes
+
