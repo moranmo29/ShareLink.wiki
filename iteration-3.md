@@ -6,9 +6,10 @@ In this round we will complete those following tasks:
 
 | #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |building the contacts page | -add contact<br> -delete contact<br> -share link to contact|
-|    2     | implement contact us page | implamentation of sending mail with the data|
-|    3     | fix bugs from previous iteration|  |
+|    1     |working on the implementation-<br>user story: sharelink between users | in:<br> my saved links <br> new links <br> my personal contacts<br> |
+|    2     |working on the implementation-<br>user story: add contact | in:<br> my personal contacts |
+|    3     | implement contact us | in:<br> contact us|
+|    4     | fix bugs from previous iteration|  |
 
 ####Product Owner
 - Adi Greenshpan
@@ -21,9 +22,8 @@ In this round we will complete those following tasks:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
 |    1     |implement add contact button | 12-15 hours| 
-|   2      |implement sharelink to contact button  | 12 hours|
-|    3     |implement delete contact button |8-10 hours|
-|    4     | implement contact us| 5-9 hours|
+|   2      |implement sharelink to contact  | 12 hours|
+|    3     | implement contact us| 5-9 hours|
 
 
 ####Tasks Status
