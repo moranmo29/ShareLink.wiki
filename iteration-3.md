@@ -6,9 +6,9 @@ In this round we will complete those following tasks:
 
 | #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |Working on the implementation -<br>User Story: 'share link' | Progress in the implementation 'share link' to:<br>-contact<br>-Email address<br>|
-|    2     | create Group class | implamentation of the group class: <br>- create group<br>- add contacts<br>- share link to all members|
-|    3     | Upload this update version on web server| Uploading the new version of the site to the network |
+|    1     |building the contacts page | -add contact<br> -delete contact<br> -share link to contact|
+|    2     | implement contact us page | implamentation of sending mail with the data|
+|    3     | fix bugs from previous iteration|  |
 
 ####Product Owner
 - Adi Greenshpan
@@ -20,10 +20,10 @@ In this round we will complete those following tasks:
 ####Implementation evaluation plan
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |Create group | 7-10 hours| 
-|   2      |add members to group  | 6-10 hours|
-|    3     |share link to group members |12-15 hours|
-|    4     | Upload this version on web server| 2 hours|
+|    1     |implement add contact button | 12-15 hours| 
+|   2      |implement sharelink to contact button  | 12 hours|
+|    3     |implement delete contact button |8-10 hours|
+|    4     | implement contact us| 5-9 hours|
 
 
 ####Tasks Status
@@ -44,4 +44,3 @@ Sequence Diagram- send link to other users
 
 ####Round Summary
 ....
-
