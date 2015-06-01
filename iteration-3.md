@@ -6,10 +6,10 @@ In this round we will complete those following tasks:
 
 | #        |           Goals                      |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |working on the implementation-<br>user story: send link to other users | Progress in the implementation 'send link':<br>in 'My Saved Link' and in 'My Personal Contact' we'll<br> add the option to share link between users <br> |
-|    2     |working on the implementation-<br>user story: add contact | in 'My Personal Contact' the user can add a new contact, <br> and there is options like: sharelink- to specific contact,<br> delete- delete the contact from the contacts |
-|    3     | implement contact us | in contact us page the user can send masseges to our<br> team for any issue|
-|    4     | option to share-link using mail| implementing a button in the homepage to share links<br> throw mail  |
+|    1     |working on the implementation-<br>user story: send link to other users | Progress in the implementation 'send link':<br>in 'My Saved Link' and in 'My Personal Contact' we'll add the option to share link between users <br> |
+|    2     |working on the implementation-<br>user story: add contact | in 'My Personal Contact' the user can add a new contact, <br> and there is options like: sharelink- to specific contact, delete- delete the contact from the contacts |
+|    3     | implement contact us | in contact us page the user can send masseges to our team for any issue|
+|    4     | option to share-link using mail| implementing a button in the homepage to share links throw mail  |
 
 ####Team members
 - Adi Greenshpan
