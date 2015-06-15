@@ -97,3 +97,8 @@ Tasks can be viewed on:
 
 
 ####General Comments
+The course gave us new knowledge in: pre-project planning, writing papers,<br>
+teamwork and the establishment of a project from concept to final product.<br>
+In addition, we have gained more experience in development, and we were exposed<br>
+to the tools currently accepted before the establishment of a project.<br> 
+The course is very important.
