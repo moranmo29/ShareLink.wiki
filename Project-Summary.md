@@ -1,12 +1,48 @@
 ### ShareLink- Project Report
 
+####[Hebrew Summary](https://drive.google.com/file/d/0B5DRcOMr5vulRVRTWVZLeHIyTTg/view?usp=sharing)
+
 ####Iter 4 summary: [The last round summary](https://drive.google.com/file/d/0B5DRcOMr5vulMDQzejdzcnQ1ejA/view?usp=sharing)
 
-####Update project documentation documents
+####Update project documentation documents<br>
+We've updated the following documents, and added repairs accordance written comments to us:<br>
+[SDS - UPDATED](https://github.com/moranmo29/ShareLink/wiki/SDS)<br>
+[Iter0 - UPDATED](https://github.com/moranmo29/ShareLink/wiki/iter0--ZFR) (adding a customer's opinion)<br>
+[Iter1 - UPDATES](https://drive.google.com/file/d/0B5DRcOMr5vulVVpMWG1zMnVjMWJ5OTJSZzZhSVZXY2p0SlRR/view)
+
+**Product durability for various glitches**<br>
+We examined the project accordance normal inputs input functions, for example:<br>
+- Add a valid link - prefix http: //<br>
+- Add contact only registered,<br>
+- must fill empty fields critical.<br>
+
+**Installation environment changes:**<br>
+The use optimized web browsers - Working on computer.
 
 ####The teamwork
+**The division of work** - each team member task was divided into different coordination<br>
+work for conventions Common parts, for example Graphic Design: maintaining a consistent<br>
+look for all pages in the site.<br>
+Example Round 1: Work as a team, on site display<br>
+**Collaboration** - all staff members up to date on all pages missions,<br>
+in case there is a need improve a page, a common task for the rest of becoming a member / s staff.<br>
+**Control** -<br>
+*Control code:*<br>
+Control code by a staff member responsible for checking<br> correctness and beyond including all pages on the site.<br>
+*General control:*<br>
+Add / Modify assignments as needed, updating and coordinating with all<br>
+of them and the like.<br>
+Reflected in all rounds, an example of our experience:<br>
+One of the tasks was to send a link rounds from a user who is not registered email -<br>
+The task was initially set to one staff member, then another couple,<br> and finally we worked all until we got on the problem<br>
+In conclusion, we think that teamwork is a better way to work.<br>
 
 ####Meeting goals
+We built all round tasks and according to the tasks that we have<br>
+created and setting times, we managed to stand our targets.<br> 
+We kept control and a more accurate estimate round after him.<br>
+Tasks can be viewed on:
+[Issues] (https://github.com/moranmo29/ShareLink/issues)
 
 ####Retrospective
 #####Three main things we learned from the project:<br>
