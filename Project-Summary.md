@@ -21,8 +21,8 @@
 
 | #        |           Details                |   
 |----------|---------------------------------------|
-|    1     | Division of labor and cooperation - each task was divided into<br> different team member (or group) while coordinating the work conventions. | 
-|    2     | Meeting deadlines - we followed the task board we have done and<br> stood tasks. | 
+|    1     | Division of labor and cooperation - each task was divided into<br> different team member (or group) while coordinating the work<br> conventions. | 
+|    2     | Meeting deadlines - we followed the task board we have done<br> and stood tasks. | 
 |    3     |  Control and monitoring - improving code, and update points that<br> come up during work.| 
 
 #####Challenges and Coping:<br>
@@ -31,7 +31,7 @@
 |----------|---------------------------------------|
 |    1     |Learning a new language Python (limited time). | 
 |    2     | Understanding new system capabilities - App Engine and using it. | 
-|    3     | **Challenges code** -<br>1. Implement Groups page using Many-to-many connections<br>2. Send link via E-mail:  We discovered writing code that only the administrator<br> can send a link to an email address (or someone with administrator permissions).<br>3. Data Store - interfacing with the DB and work with him.| 
+|    3     | **Challenges code** -<br>1. Implement Groups page using Many-to-many connections<br>2. Send link via E-mail:  We discovered writing code that only<br> the administrator can send a link to an email address (or someone with<br> administrator permissions).<br>3. Data Store - interfacing with the DB and work with him.| 
 
 #####Risks
 - Bad use of the site - Sending spam (therefore you can send a single man-Link single contact at a time)
