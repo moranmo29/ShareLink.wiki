@@ -6,7 +6,7 @@ In this round we will complete those following tasks:
 | #        |           Goals                      |           Description            |
 |----------|---------------------------------------|----------------------------------|
 |    1     | implementing a button to 'create group' from the gruops page | User can create group by click on 'create group' button and add contacts to group.  |
-|    2      | implement delete group boutton |Manager-User can delete group Member-User can remove himself from group by delete.  |
+|    2      | implement delete group boutton |Manager-User can delete group<br>Member-User can remove himself from group by delete.  |
 |    3     |  implement chat massegges area - in Groups page|User can send link and share it on chat with the group. |
 |    4     | building special Data Base for Groups page|  unique data-base for this page.|
 
