@@ -31,7 +31,7 @@ Use cases and user stories, as well as infrastructure and required preparations 
 - [Huboard\iter1- ZFR] (https://github.com/moranmo29/ShareLink/milestones/iter1-%20MVP)
 
 ####Prototype
-- [ShareLink prototype version] (http://share-link-2015.appspot.com/)
+- [ShareLink prototype version] (http://sharelink2015.appspot.com/)
 
 ####Task planning for next round
 In the next round we will complete those following tasks:
@@ -46,4 +46,5 @@ In the next round we will complete those following tasks:
 
 ####Testing
 we'll check that we can enter the site from the internet and check that all the buttons work and directe to the right pages.
+
 
