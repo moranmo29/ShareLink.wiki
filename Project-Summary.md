@@ -8,8 +8,8 @@
 ####B. Update project documentation documents:<br>
 We've updated the following documents, and added changes according to comments written to us:<br>
 [SDS - UPDATED](https://github.com/moranmo29/ShareLink/wiki/SDS)<br>
-[Iter0 - UPDATED](https://github.com/moranmo29/ShareLink/wiki/iter0--ZFR) (adding a customer's opinion)<br>
-[Iter1 - UPDATES](https://drive.google.com/file/d/0B5DRcOMr5vulVVpMWG1zMnVjMWJ5OTJSZzZhSVZXY2p0SlRR/view)
+[Iter0 - UPDATED](https://github.com/moranmo29/ShareLink/wiki/iter0--ZFR)<br>
+[Iter1 - UPDATES](https://drive.google.com/file/d/0B5DRcOMr5vulVVpMWG1zMnVjMWJ5OTJSZzZhSVZXY2p0SlRR/view) (adding a customer's opinion)<br>
 
 **Product durability for various glitches**<br>
 While working on the project we checked that the input is right according to our functions, for example:<br>
@@ -17,6 +17,10 @@ While working on the project we checked that the input is right according to our
 - Add only registered contacts<br>
 - must fill empty fields critical<br>
 - insert valid e-mail address in 'Home' page, without registration.<br>
+<code>function validateEmail(email){</code><br> 
+ <code>var re = /^([\w-]+(?:\.[\w-]+)*)@((?:[\w-]+\.)*\w[\w-]{0,66})\.([a-z]{2,6}(?:\.[a-z]{2})?)$/i;</code><br>
+  <code>return re.test(email);}</code><br>
+[to the file code - (line 65)](https://github.com/moranmo29/ShareLink/blob/master/web/static/js/index.js)
 
 **Installation environment changes:**<br>
 The use optimized web browsers - Working on every computer.
@@ -40,20 +44,24 @@ The task was initially set to one staff member, then another couple,<br> and fin
 In conclusion, we think that teamwork is a better way to work.<br>
 
 ####D. Meeting goals
-We built all round tasks and according to the tasks that we have<br>
+Every iteration our aim was to implement user-story to show the customer tangible progress,<br>  
+we built all round tasks and according to the tasks that we have<br>
 created and setting times, we managed to stand our targets.<br> 
+Schedule hourly were not effective for us, but times by day - yes.<br>
 We kept control and a more accurate estimate round after him.<br>
 Tasks can be viewed on:
 [Issues] (https://github.com/moranmo29/ShareLink/issues)
 
 ####E. Retrospective
-#####Three main things we learned from the project:<br>
+#####Five main things we learned from the project:<br>
 
 | #        |           Details                 |   
 |----------|---------------------------------------|
-|    1     | App Engine - work on a copy, after coordination<br>insert and synchronize source folder. | 
-|    2     | Write questions in the chat of the project team- gitter. | 
-|    3     |  Create a list of bugs online with the appropriate permissions.| 
+|    1     |List comments - For every change at work we wrote a comment to the<br>other team members know what is being done |
+|    2     | App Engine - work on a copy, after coordination<br>insert and synchronize source folder. | 
+|    3     | Write questions in the chat of the project team- gitter. | 
+|    4     |  Create a list of bugs online with the appropriate permissions.| 
+|    5     | Allocate time for tasks that not have been made. |
 
 #####Conservation issues:<br>
 
@@ -70,19 +78,24 @@ Tasks can be viewed on:
 |    1     |Learning a new language Python (limited time). | 
 |    2     | Understanding new system capabilities - App Engine and using it. | 
 |    3     | **Challenges code** -<br>1. Implement Groups page using Many-to-many connections<br>2. Send link via E-mail:  We discovered writing code that only<br> the administrator can send a link to an email address (or someone with<br> administrator permissions).<br>3. Data Store - interfacing with the DB and work with him.| 
+|    4     | Team-work the first time we worked as a team, we had to learn how to work together.  |
 
 #####Risks
 - Bad use of the site - Sending spam (therefore you can send a single man-Link single contact at a time)
 - Not to be on time - could lead to the delay.
+- We dealt with the outbreak of a database so we moved to md5
+
+#####Guest Lecture
+Guest reached introduced us to the world of start-ups, we realized the importance of the course and lessons learned: using GitHub, write commits.
 
 #####Tools help
 - **GitHub** - project management revolved around working with the GitHub.
 <br>*wiki page:* it has details of all the project stages, with relevant documents, code snippets and link to.
-<br>*GitHub chat* - online availability of lecturers and members of the project.<br>
+<br>*Giiter- GitHub chat* - online availability of lecturers and members of the project.<br>
 - **HuBoard** - board Project management tasks are managed in accordance rounds.<br>
 - **Debug F12** - Working with the debugger helps and improves the code.<br>
 - **App Engine** - Custom project in app-engine provides many features.<br>
-- **Lectures and exercises** - assisted learning topics relevant to the project.<br>
+- **Lectures, exercises and labs** - assisted learning topics relevant to the project.<br>
 <br>(Creating a login, creating groups, commands and working with GitHub, SRS, SDS)
 
 #####Development Process
@@ -95,8 +108,9 @@ Tasks can be viewed on:
 - Iter1 - Iter4<br>
 - Project summary<br>
 
-
-
+#####Work with client
+At the end of Every round the customer see the progress of the project, given thought and focused us about these features that is interested in seeing.
+The work was challenging, we learned need to be on time - and most importantly inform the client about changes that have not been agreed.
 
 ####F. General Comments
 The course gave us new knowledge in: pre-project planning, writing papers,<br>
