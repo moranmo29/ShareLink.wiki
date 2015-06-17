@@ -2,24 +2,26 @@
 
 ####[Hebrew Summary](https://drive.google.com/file/d/0B5DRcOMr5vulRVRTWVZLeHIyTTg/view?usp=sharing)
 
-####Iter 4 summary: [The last round summary](https://drive.google.com/file/d/0B5DRcOMr5vulMDQzejdzcnQ1ejA/view?usp=sharing)
+####A. Iteration 4 summary:<br>
+[iter4 summary](https://drive.google.com/file/d/0B5DRcOMr5vulMDQzejdzcnQ1ejA/view?usp=sharing)
 
-####Update project documentation documents<br>
-We've updated the following documents, and added repairs accordance written comments to us:<br>
+####B. Update project documentation documents:<br>
+We've updated the following documents, and added changes according to comments written to us:<br>
 [SDS - UPDATED](https://github.com/moranmo29/ShareLink/wiki/SDS)<br>
 [Iter0 - UPDATED](https://github.com/moranmo29/ShareLink/wiki/iter0--ZFR) (adding a customer's opinion)<br>
 [Iter1 - UPDATES](https://drive.google.com/file/d/0B5DRcOMr5vulVVpMWG1zMnVjMWJ5OTJSZzZhSVZXY2p0SlRR/view)
 
 **Product durability for various glitches**<br>
-We examined the project accordance normal inputs input functions, for example:<br>
+While working on the project we checked that the input is right according to our functions, for example:<br>
 - Add a valid link - prefix http: //<br>
-- Add contact only registered,<br>
-- must fill empty fields critical.<br>
+- Add only registered contacts<br>
+- must fill empty fields critical<br>
+- insert valid e-mail address in 'Home' page, without registration.<br>
 
 **Installation environment changes:**<br>
-The use optimized web browsers - Working on computer.
+The use optimized web browsers - Working on every computer.
 
-####The teamwork
+####C.The teamwork
 **The division of work** - each team member task was divided into different coordination<br>
 work for conventions Common parts, for example Graphic Design: maintaining a consistent<br>
 look for all pages in the site.<br>
@@ -37,14 +39,14 @@ One of the tasks was to send a link rounds from a user who is not registered ema
 The task was initially set to one staff member, then another couple,<br> and finally we worked all until we got on the problem<br>
 In conclusion, we think that teamwork is a better way to work.<br>
 
-####Meeting goals
+####D. Meeting goals
 We built all round tasks and according to the tasks that we have<br>
 created and setting times, we managed to stand our targets.<br> 
 We kept control and a more accurate estimate round after him.<br>
 Tasks can be viewed on:
 [Issues] (https://github.com/moranmo29/ShareLink/issues)
 
-####Retrospective
+####E. Retrospective
 #####Three main things we learned from the project:<br>
 
 | #        |           Details                 |   
@@ -96,7 +98,7 @@ Tasks can be viewed on:
 
 
 
-####General Comments
+####F. General Comments
 The course gave us new knowledge in: pre-project planning, writing papers,<br>
 teamwork and the establishment of a project from concept to final product.<br>
 In addition, we have gained more experience in development, and we were exposed<br>
