@@ -9,7 +9,7 @@
 We've updated the following documents, and added changes according to comments written to us:<br>
 [SDS - UPDATED](https://github.com/moranmo29/ShareLink/wiki/SDS)<br>
 [Iter0 - UPDATED](https://github.com/moranmo29/ShareLink/wiki/iter0--ZFR)<br>
-[Iter1 - UPDATES](https://drive.google.com/file/d/0B5DRcOMr5vulVVpMWG1zMnVjMWJ5OTJSZzZhSVZXY2p0SlRR/view) (adding a customer's opinion)<br>
+[Iter1 - UPDATED](https://drive.google.com/file/d/0B5DRcOMr5vulVVpMWG1zMnVjMWJ5OTJSZzZhSVZXY2p0SlRR/view) (adding a customer's opinion)<br>
 
 **Product durability for various glitches**<br>
 While working on the project we checked that the input is right according to our functions, for example:<br>
@@ -90,8 +90,8 @@ Guest reached introduced us to the world of start-ups, we realized the importanc
 
 #####Tools help
 - **GitHub** - project management revolved around working with the GitHub.
-<br>*wiki page:* it has details of all the project stages, with relevant documents, code snippets and link to.
-<br>*Giiter- GitHub chat* - online availability of lecturers and members of the project.<br>
+<br>***wiki page:*** it has details of all the project stages, with relevant documents, code snippets and link to.
+<br>***Giiter- GitHub chat*** - online availability of lecturers and members of the project.<br>
 - **HuBoard** - board Project management tasks are managed in accordance rounds.<br>
 - **Debug F12** - Working with the debugger helps and improves the code.<br>
 - **App Engine** - Custom project in app-engine provides many features.<br>
