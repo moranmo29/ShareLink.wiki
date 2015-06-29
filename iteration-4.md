@@ -34,6 +34,8 @@ In this round we will complete those following tasks:
 Screenshots [before](https://drive.google.com/file/d/0B5DRcOMr5vulYWxtVElmNU5CMkk/view?usp=sharing) 
 <br>
 Screenshots [after](https://drive.google.com/file/d/0B5DRcOMr5vulNkk1VUg3MTRuQXc/view?usp=sharing)
+<br>
+Screenshots [extra-featurs](https://drive.google.com/file/d/0B5DRcOMr5vulTGc1ZTNWSlhXQnc/view?usp=sharing)
 
 ####Relevant diagrams
 <br>
