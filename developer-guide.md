@@ -41,6 +41,6 @@ In order to compile this project-code you will need to install:
 ##New version
 ##Bugs 
 Bugs list:<br> 
-[link] soon <br/>
+[link](http://scribbless.com/lists/list/277189) <br/>
 
 
