@@ -22,7 +22,7 @@ This app helps the user in:
 - sharing links to groups.
 - saving sites that the user frequently use and keeping sites that intresting us.
 
-####[chat](https://gitter.im/moranmo29/teamShareLink )
+####[chat](https://gitter.im/MottiDahan/GeTremp)
 
 The project is conducted as part of the software engineering course at the Azrieli jerusalem college engneering 
 [course site](https://github.com/jce-il/se-class/wiki)
