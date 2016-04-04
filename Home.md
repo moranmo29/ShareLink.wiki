@@ -1,6 +1,6 @@
-# ![Logo](https://drive.google.com/drive/my-drive)
+# ![Logo](https://www.imageupload.co.uk/images/2016/04/04/LOGO.png)
 
-# [![Logo](https://drive.google.com/drive/my-drive)](http://sharelink2015.appspot.com/ )
+# [![Logo](https://www.imageupload.co.uk/images/2016/04/04/LOGO.png)](http://sharelink2015.appspot.com/ )
 For - Everyone
 <br>
 Who - Wants to share links with friends or to share links after a hard search
